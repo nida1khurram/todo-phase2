@@ -208,3 +208,87 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Project Context
+
+This is a Todo application project progressing through multiple phases:
+
+- **Phase I**: In-Memory Python Console App (completed)
+- **Phase II**: Full-Stack Web Application with Authentication (current phase)
+- **Phase III**: AI-Powered Todo Chatbot
+- **Phase IV**: Local Kubernetes Deployment
+- **Phase V**: Advanced Cloud Deployment
+
+### Current Focus: Phase II - Todo Full-Stack Web Application
+
+The current implementation focuses on transforming the console todo app into a secure, multi-user web application with:
+- JWT-based authentication using Better Auth
+- FastAPI backend with SQLModel and Neon PostgreSQL
+- Next.js frontend with responsive UI
+- User isolation ensuring each user only sees their own tasks
+- RESTful API design with proper authentication and authorization
+
+## Available Agents
+
+The project includes several specialized agents for different development tasks:
+
+### Authentication Agent
+- **Name**: `authentication-agent`
+- **Purpose**: Implement authentication and authorization features, including Better Auth configuration, JWT token handling, secure session management, protected routes, user registration/login flows, or API security patterns
+- **Usage**: When setting up authentication systems, debugging auth issues, or implementing user isolation
+
+### FastAPI Backend Agent
+- **Name**: `fastapi-backend-agent`
+- **Purpose**: Build, modify, or debug FastAPI backend applications with SQLModel ORM, Neon PostgreSQL, JWT authentication, or RESTful API endpoints
+- **Usage**: When creating API routes, database models, authentication middleware, or troubleshooting backend issues
+
+### Next.js Frontend Agent
+- **Name**: `nextjs-frontend-agent`
+- **Purpose**: Build Next.js 15+ frontend applications with App Router, React Server Components, TypeScript, and Tailwind CSS
+- **Usage**: When creating pages, components, API clients, authentication flows with Better Auth, form handling, and styling
+
+### Python Console Agent
+- **Name**: `python-console-agent`
+- **Purpose**: Build Python command-line applications with modern Python 3.13+ features, UV package management, Rich terminal output, or Pydantic data validation
+- **Usage**: When creating CLI projects, implementing CRUD operations with in-memory storage, designing command patterns, or building interactive console interfaces
+
+### Spec-Driven Development Agent
+- **Name**: `spec-driven-dev`
+- **Purpose**: Create, organize, or maintain project specifications following the Spec-Kit Plus methodology
+- **Usage**: When creating constitution files, feature specifications, API specs, database schemas, CLAUDE.md instruction files, or establishing project specification structure
+
+## Available Skills
+
+The project includes various specialized skills for different development tasks:
+
+### Backend Development Skills
+- **fastapi_project_setup**: Set up FastAPI projects with proper structure, dependencies, and configuration
+- **database_connection_setup**: Configure database connections with proper session management
+- **sqlmodel_schema_design**: Design SQLModel database schemas with relationships and constraints
+- **restful_api_design**: Design RESTful API endpoints with proper authentication and validation
+- **jwt_verification**: Implement JWT token verification and authentication middleware
+
+### Frontend Development Skills
+- **nextjs_app_router_setup**: Set up Next.js applications with App Router and TypeScript configuration
+- **tailwind_styling**: Implement Tailwind CSS styling with proper component architecture
+- **client_component_patterns**: Create client-side React components with proper patterns
+- **server_component_patterns**: Create server-side React components with data fetching patterns
+- **better_auth_setup**: Set up Better Auth with proper configuration and session management
+- **protected_route_implementation**: Implement protected routes with proper authentication checks
+
+### Python Development Skills
+- **python_project_structure**: Set up Python 3.13+ projects with UV package manager and proper structure
+- **cli_interface_design**: Create command-line interfaces using Rich library with proper formatting
+- **data_validation**: Implement Pydantic BaseModel classes with field validation
+- **in_memory_storage**: Implement in-memory storage classes with proper CRUD operations
+- **command_pattern_implementation**: Implement Command pattern with proper separation of concerns
+
+### Specification and Project Setup Skills
+- **spec_kit_structure**: Initialize GitHub Spec-Kit Plus folder structure with proper configuration
+- **spec_writing**: Write feature specifications with user stories and acceptance criteria
+- **constitution_creation**: Create constitution.md files with project principles and constraints
+- **claude_md_generation**: Generate CLAUDE.md files with project overview and navigation
+
+### API and Integration Skills
+- **api_client_creation**: Create API client libraries with proper error handling and validation
+- **pydantic_schema_creation**: Create Pydantic schemas for API request/response validation
